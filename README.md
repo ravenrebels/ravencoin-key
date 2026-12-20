@@ -20,11 +20,11 @@ console.log(wallet);
 **Output:**
 ```json
 {
-  "address": "RKbP9SMo2KTKWsiTrEDhTWPuaTwfuPiN8G",
+  "address": "RT2WyFBFYqNCMqwshNhekZ5khFUhsnRA2H",
   "mnemonic": "orphan resemble brain dwarf bus fancy horn among cricket logic duty crater",
-  "privateKey": "a5592434532a09a73350906f7846d272135a56b5a34d900659b31d2bb1aa6dfe",
-  "publicKey": "038949bfe6150838e253966636bf6dc374d8036cd699a81fbdd96b0042978145cb",
-  "WIF": "KyWuYcev1hJ7YJZTjWx8coXNRm4jRbMEhgVVVC8vDcTaKRCMASUE",
+  "privateKey": "bca3374cdb0ccdfab7bd89847245bd31cb5cbbd59f0ea0f26328f6a9cc5a9f0b",
+  "publicKey": "03f55d785a075b0b44abc98fcba815060c596b05562eafb20267282f7064e28657",
+  "WIF": "L3YQ1xVaNkjt4CJCo9rQmph1Gff3iQpnttqweRquXH5BjoEzwhDa",
   "network": "rvn",
   "path": "m/44'/175'/0'/0/0"
 }
